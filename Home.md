@@ -4,7 +4,7 @@ Clone the git repository like this:
 
 `$ git clone git@github.com:EECS-NTNU/fomo.git`
 
-(This requires that you have set up ssh keys on your github account). 
+This requires that you have set up ssh keys on your github account. 
 
 # Installation
 
