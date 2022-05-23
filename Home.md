@@ -20,7 +20,7 @@ Look at the file `main.py`.  This file sets up an example simulation, runs it an
 
 # Source Code Organization
 
-The system is divided into the following main parts, each organized into different subdirectories:
+The system is divided into the following main parts:
 
 * Global settings (file `settings.py`)
 * Initial state generation (subdirectory `init_state`)
