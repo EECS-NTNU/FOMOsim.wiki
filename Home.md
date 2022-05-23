@@ -56,7 +56,7 @@ Your simulation object has a member `metrics` (sim/Metric.py) where various data
 **work in progress**
 
 * The **Fast-Track**-button can be used during development for testing code in the "dashboard-environment"
-* The **`main.py`**-button is used to escape from the GUI and continue executing main.py. (The flag settings.USER_INTERFACE_MODE set to "CMD" skips the GUI) 
+* The **`main.py`**-button is used to escape from the GUI and continue executing main.py. (The flag `settings.USER_INTERFACE_MODE` set to `"CMD"` skips the GUI) 
 * The **Exit**-button terminates the simulator.
 * **Main user feedback** is given below these buttons. Light blue text is used to warn lengthy operations, orange to give error messages, and light green to inform about success. 
 * The **Download Oslo trips section** is used for downloading historical data in JSON format from Oslo City Bike (`https://data.urbansharing.com/oslobysykkel.no/trips/v1/`) to a local folder (`init_state/cityBike/data/Oslo/tripData`).  
