@@ -12,7 +12,7 @@ On Linux, run the following commands to install python dependencies:
 
 `$ sudo apt install python3-tk libasound2-dev`
 
-`$ pip3 install shapely numpy sklearn progress pandas matplotlib networkx tensorflow openpyxl black==20.8b1 folium`
+`$ pip3 install shapely numpy progress matplotlib tensorflow geopy pandas sklearn gurobipy PySimpleGUI beepy jsonpickle`
 
 # Example Simulation
 
