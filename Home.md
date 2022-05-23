@@ -10,7 +10,7 @@ This requires that you have set up ssh keys on your github account.
 
 On Linux, run the following commands to install python dependencies:
 
-`$ sudo apt install python3-tk libasound2-dev`
+`$ sudo apt install python3-tk libasound2-dev python3-pil.imagetk`
 
 `$ pip3 install shapely numpy progress matplotlib tensorflow geopy pandas sklearn gurobipy PySimpleGUI beepy jsonpickle`
 
