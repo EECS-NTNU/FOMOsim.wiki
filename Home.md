@@ -30,7 +30,7 @@ The system is divided into the following main parts, each organized into differe
 
 ## Implementing a new Policy
 
-Subclass the Policy-class found in `policy/Policy.py`.  The `get_best_action()` method must be reimplemented by your subclass and is responsible for returning the next action for the given service vehicle.  The method gets a reference to the simulator object, from which all simulator state can be obtained. 
+Subclass the Policy-class found in `policy/policy.py`.  The `get_best_action()` method must be reimplemented by your subclass and is responsible for returning the next action for the given service vehicle.  The method gets a reference to the simulator object, from which all simulator state can be obtained. 
 
 Some useful functions and objects found through the simulator object:
 * simul.day(): Return current day
