@@ -27,6 +27,7 @@ The system is divided into the following main parts, each organized into differe
 * Event simulator (subdirectory `sim`)
 * Policy (subdirectory `policy`)
 * Visualization (subdirectory `visualization`)
+* GUI dashboard (subdirectory `GUI`)
 
 ## Implementing a new Policy
 
