@@ -14,7 +14,7 @@ On Linux, run the following command to install python dependencies:
 
 # Example Simulation
 
-Look at the file `main.py`.  This file sets up an example simulation, runs it and visualizes the result.  On linux, go to the source code directory and execute the python script like this:
+Look at the file `main.py`.  This file sets up an example simulation, runs it and visualizes the result.  On Linux, go to the source code directory and execute the python script like this:
 
 `$ ./main.py`
 
