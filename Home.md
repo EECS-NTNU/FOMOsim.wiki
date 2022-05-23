@@ -8,7 +8,9 @@ This requires that you have set up ssh keys on your github account.
 
 # Installation
 
-On Linux, run the following command to install python dependencies:
+On Linux, run the following commands to install python dependencies:
+
+`$ sudo apt install python3-tk libasound2-dev`
 
 `$ pip3 install shapely numpy sklearn progress pandas matplotlib networkx tensorflow openpyxl black==20.8b1 folium`
 
