@@ -18,5 +18,11 @@ Look at the file `main.py`.  This file sets up an example simulation, runs it an
 
 `$ ./main.py`
 
+# Source Code Organization
 
+The system is divided into the following main parts:
 
+* Initial state generation (subdirectory `init_state`)
+* Ideal state calculation (subdirectory `ideal_state`)
+* Event simulator (subdirectory `sim`)
+* Policy (subdirectory `policy`)
