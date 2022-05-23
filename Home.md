@@ -26,6 +26,7 @@ The system is divided into the following main parts, each organized into differe
 * Ideal state calculation (subdirectory `ideal_state`)
 * Event simulator (subdirectory `sim`)
 * Policy (subdirectory `policy`)
+* Visualiztion (subdirectory `visualization`)
 
 ## Implementing a new Policy
 
