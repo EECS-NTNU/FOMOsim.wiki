@@ -43,3 +43,6 @@ Some useful functions and objects found through the simulator object:
 * simul.state.get_distance(): Get distance between two stations
 * simul.state.get_trip_speed(): Get average bike speed between two stations
 
+## Investigating Simulation Results
+
+Your simulation object has a member `metrics` (sim/Metric.py) where various data about the simulation is collected. 
