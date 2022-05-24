@@ -71,7 +71,7 @@ __IMAGE of GUI will appear here__
 * The **Set initial state section**
   * tbw ...
 
-## GUI dashboard source code organization (and limitations)
+## source code organization
 
 The GUI dashboard subsystem consists of the following main parts:
 
@@ -82,7 +82,9 @@ The GUI dashboard subsystem consists of the following main parts:
 * script storage (subdirectory `scripts`)
 * logg-file storage (file `loggFiles`)
 
+## limitations in current prototype
 
+* 
 
 
 
