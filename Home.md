@@ -53,7 +53,7 @@ Your simulation object has a member `metrics` (sim/Metric.py) where various data
 
 ## Using the GUI (dashboard)
 
-**work in progress**
+The dashboard was developed as an aid for testing of various simulators and components. It is currently an incomplete prototype, and can be modified and extended after concrete wishes from users. Many of the FOMO simulator operations take several minutes, and for operations that take more than 1-2 seconds a sound signal is given upon completion.
 
 * The **Fast-Track**-button can be used during development for testing code in the "dashboard-environment"
 * The **`main.py`**-button is used to escape from the GUI and continue executing main.py. (The flag `settings.USER_INTERFACE_MODE` set to `"CMD"` skips the GUI) 
@@ -64,8 +64,24 @@ Your simulation object has a member `metrics` (sim/Metric.py) where various data
   * The **All Oslo**-button prefills these fields with 1 and 35 
   * **Clear** clears those fields
   * **Download Oslo** starts the downloading. Progress is shown in terminal (console)
-* The **Select city section** ...
-  * 
+* The **Select city section**
+  * **Find stations and distances** can be used after selecting a city, and it will produce two textfiles `stations.txt` and `Distances.txt` in the subdirectory `init_state\cityBike\data\cityName`. Currently cityName can be "Oslo" or "Utopia". The task is performed by the function `calcDistances(cityName)` from `parse.py`. The city **Utopia** is artificial, and used to speed up testing since processing tripdata from Oslo is much more timeconsuming.
+ 
 * ----------------------------
+
+## GUI dashboard source code organization (and limitations)
+
+The GUI dashboard subsystem consists of the following main parts:
+
+* GUI main loop (file `dashboard.py`)
+* GUI layout (file `GUI_layout.py`)
+* GUI command and script handler (file `script.py`)
+* GUI helper functions (file `GUIhelpers.py`)
+* script storage (subdirectory `scripts`)
+* logg-file storage (file `loggFiles`)
+
+
+
+
 
 
