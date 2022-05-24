@@ -70,10 +70,8 @@ __IMAGE of GUI will appear here__
   * **Find stations and distances** can be used after selecting a city, and it will produce two textfiles `stations.txt` and `Distances.txt` in the subdirectory `init_state\cityBike\data\cityName`. Currently cityName can be "Oslo" or "Utopia". The task is performed by the function `calcDistances(cityName)` from `parse.py`. The city **Utopia** is artificial, and used to speed up testing since processing tripdata from Oslo is much more time consuming.
 * The **Set initial state section**
   * tbw ...
- 
-* ----------------------------
 
-## GUI dashboard source code organization (and limitations)
+### GUI dashboard source code organization (and limitations)
 
 The GUI dashboard subsystem consists of the following main parts:
 
