@@ -60,7 +60,7 @@ __IMAGE of GUI will appear here__
 * The **Fast-Track**-button can be used during development for testing code in the "dashboard-environment"
 * The **`main.py`**-button is used to escape from the GUI and continue executing `main.py`. (The flag `settings.USER_INTERFACE_MODE` set to `"CMD"` can be used to skip the GUI entirely) 
 * The **Exit**-button terminates the simulator.
-* **Main user feedback** is given below these buttons. Light blue text is used to warn lengthy operations, orange to give error messages, and light green to inform about success. 
+* **Main user feedback** is given below these buttons. Light blue text is used to warn lengthy operations, orange to give error messages, and light green to inform about success. Some error messages are currently only given in the terminal (console).
 * The **Download Oslo trips section** is used for downloading historical data in JSON format from Oslo City Bike `https://data.urbansharing.com/oslobysykkel.no/trips/v1/` to a local folder `init_state/cityBike/data/Oslo/tripData`.  
   *  The current implementation numbers the 35 months from April 2019 to February 2022 as 1..35. Months to download are specified in input fields _From:_ and _To:_. 
   * The **All Oslo**-button prefills these fields with 1 and 35 
