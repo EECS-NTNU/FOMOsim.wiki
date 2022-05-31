@@ -14,6 +14,11 @@ On Linux, run the following commands to install python dependencies:
 
 `$ pip3 install shapely numpy progress matplotlib tensorflow geopy pandas sklearn gurobipy PySimpleGUI beepy jsonpickle`
 
+On Windows (Win 10, or Win 11), the code is running with the following setup:
+* Python 3.9.6 64-bit (Other variants may work, but do not use 3.10)
+* In the file `gleditsch_hagen.py` under subdirectory `policies` the Java Virtual Machine (JVM) is started by `jpype` and sincethe `jar` files are located differently under linux and windows you must pick up your computers name by `gethostname()` and extend the if-test
+* Visual Studio Code with standard setup for python. It provides excellent editor and debugging functionalities. The same pip3 install commands are run from ther VS code terminal
+
 # Example Simulation
 
 Look at the file `main.py`.  This file sets up an example simulation, runs it and visualizes the result.  On Linux, go to the source code directory and execute the python script like this:
