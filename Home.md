@@ -17,7 +17,7 @@ On Linux, run the following commands to install python dependencies:
 On Windows (Win 10, or Win 11), the code is running with the following setup:
 * Python 3.9.6 64-bit (Other variants may work, but do not use 3.10)
 * In the file `gleditsch_hagen.py` under subdirectory `policies` the Java Virtual Machine (JVM) is started by `jpype` and sincethe `jar` files are located differently under linux and windows you must pick up the name of your computer by `gethostname()` and extend the if-test
-* Visual Studio Code with standard setup for python. It provides excellent editor and debugging functionalities. The same pip3 install commands are run from ther VS code terminal
+* Visual Studio Code with standard setup for python. It provides excellent editor and debugging functionalities. The same pip3 install commands are run from the VS code terminal
 
 # Example Simulation
 
