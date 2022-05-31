@@ -74,7 +74,7 @@ __IMAGE of GUI will appear here__
   * **Clear** clears those fields
   * **Download Oslo** starts the downloading. Progress is shown in terminal (console)
 * The **Select city section**
-  * **Find stations and distances** can be used after selecting a city, and it will produce two textfiles `stations.txt` and `Distances.txt` in the subdirectory `init_state\cityBike\data\cityName`. Currently cityName can be "Oslo" or "Utopia". The task is performed by the function `calcDistances(cityName)` from `parse.py`. The city **Utopia** is artificial, and used to speed up testing since processing tripdata from Oslo is much more time consuming.
+  * **Find stations and distances** can be used after selecting a city, and it will produce two textfiles `stations.txt` and `Distances.txt` in the subdirectory `init_state\cityBike\data\cityName`. Currently cityName can be "Oslo" or "Utopia". The task is performed by the function `calcDistances(cityName)` from `parse.py`. The city **Utopia** is artificial, and used to speed up testing by providing small real or synthetic tripdata files instead of the the full trip data sets from Oslo CityBike. **Bergen** is not yet implemented.
 * The **Set initial state section**
   * tbw ...
 
