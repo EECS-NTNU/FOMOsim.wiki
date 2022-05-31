@@ -76,7 +76,10 @@ __IMAGE of GUI will appear here__
 * The **Select city section**
   * **Find stations and distances** can be used after selecting a city, and it will produce two textfiles `stations.txt` and `Distances.txt` in the subdirectory `init_state\cityBike\data\cityName`. Currently cityName can be "Oslo" or "Utopia". The task is performed by the function `calcDistances(cityName)` from `parse.py`. The city **Utopia** is artificial, and used to speed up testing by providing small real or synthetic tripdata files instead of the the full trip data sets from Oslo CityBike. **Bergen** is not yet implemented.
 * The **Set initial state section**
-  * tbw ...
+  * The section offers three ways to set an initial state for the simulations. 
+    * **Fosen & Haldorsen** is used for the given week number, entered in the field _Week no:_. For Oslo the week can be in the range 1..53. If the field is empty, 53 will be assumed.  For Utopia, week 48 is the only week number currently available. The button calls `get_initial_state` from `init_state.cityBike.parse.py` with hardwired default values for the last three parameters: `bike_class`("Bike"), `number_of_vans`(1), `random_seed`(1) 
+    * For **Haflan, Haga & Spetalen** the _Week no_ field is not relevant. The button calls `get_initial_state` from `init_state.entur.scripts.py` with hardwired parameters with the same values as used in `main.py`.  
+    * The **Test state** button is used for setting up small synthetic initial states. Currently ... **to be continued**
 
 ## Source code organization
 
