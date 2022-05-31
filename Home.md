@@ -25,6 +25,8 @@ Look at the file `main.py`.  This file sets up an example simulation, runs it an
 
 `$ ./main.py`
 
+Using Windows and VS code, open `main.py` and press F5 to start with debugging, or Ctrl+F5 to start without debugging.
+
 # Source Code Organization
 
 The system is divided into the following main parts:
