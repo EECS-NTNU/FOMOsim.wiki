@@ -57,7 +57,7 @@ Some useful functions and objects found through the simulator object:
 
 Your simulation object has a member `metrics` (sim/Metric.py) where various data about the simulation is collected. 
 
-# Using the GUI dashboard (optional)
+# GUI dashboard (optional)
 
 The dashboard was developed as an aid for testing of various simulators and components. It is currently an incomplete prototype, and can be modified and extended after concrete wishes from users. Many of the FOMO simulator operations take several minutes, and for operations that take more than 1-2 seconds a sound signal is given upon completion. The flag `settings.USER_INTERFACE_MODE` must be set to `"GUI"` to start the dashboard.
 
@@ -66,16 +66,7 @@ __IMAGE of GUI will appear here__
 [Details on GUI functionality and limitations](https://github.com/EECS-NTNU/fomo/wiki/GUI-functionality-and-limitations)
 
 
-## Source code organization
 
-The GUI dashboard subsystem consists of the following main parts:
-
-* GUI main loop (file `dashboard.py`)
-* GUI layout (file `GUI_layout.py`)
-* GUI command and script handler (file `script.py`)
-* GUI helper functions (file `GUIhelpers.py`)
-* script storage (subdirectory `scripts`)
-* logg-file storage (file `loggFiles`)
 
 
 
