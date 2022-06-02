@@ -65,6 +65,8 @@ __IMAGE of GUI will appear here__
 
 [Details on GUI functionality and limitations](https://github.com/EECS-NTNU/fomo/wiki/GUI-functionality-and-limitations)
 
+[GUI subsystem source code description](https://github.com/EECS-NTNU/fomo/wiki/GUI-subsystem-source-code-organization)
+
 
 
 
