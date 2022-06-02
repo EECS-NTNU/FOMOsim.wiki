@@ -77,9 +77,6 @@ The GUI dashboard subsystem consists of the following main parts:
 * script storage (subdirectory `scripts`)
 * logg-file storage (file `loggFiles`)
 
-## Limitations in current prototype
-
-* 
 
 
 
