@@ -15,7 +15,9 @@
   * The section offers three ways to set an initial state for the simulations. 
     * **Fosen & Haldorsen** is used for the given week number, entered in the field _Week no:_. For Oslo the week can be in the range 1..53. If the field is empty, 53 will be assumed.  For Utopia, week 48 is the only week number currently available. The button calls `get_initial_state` from `init_state.cityBike.parse.py` with hardwired default values for the last three parameters: `bike_class`("Bike"), `number_of_vans`(1), `random_seed`(1) 
     * For **Haflan, Haga & Spetalen** the _Week no_ field is not relevant. The button calls `get_initial_state` from `init_state.entur.scripts.py` with hardwired parameters with the same values as used in `main.py`.  
-    * The **Test state** button is used for setting up small synthetic initial states. Currently ... **to be continued**
+    * The **Test state** button is used for setting up small synthetic initial states. Currently it implements an all-to-all topology with 4 stations, equal distances, speeds and probabilities. This and similar synthetic initial states can be useful for testing since their simplicity and regularity makes it easier to check if the traffic generated from simulation is correct. 
+* The **Calculate target state section**
+  * ... **to be continued**
 
 
 ## Limitations in current prototype
