@@ -1,5 +1,3 @@
-# GUI functionality and limitations
-
 * The **Fast-Track**-button can be used during development for testing your own code in the "dashboard-environment"
 * The **`main.py`**-button is used to escape from the GUI and continue executing `main.py`. (The flag `settings.USER_INTERFACE_MODE` set to `"CMD"` can be used to skip the GUI entirely) 
 * The **Exit**-button terminates the simulator.
