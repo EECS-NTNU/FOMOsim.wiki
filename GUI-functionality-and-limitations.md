@@ -1,3 +1,5 @@
+## GUI functionality
+
 * The **Fast-Track**-button can be used during development for testing your own code in the "dashboard-environment"
 * The **`main.py`**-button is used to escape from the GUI and continue executing `main.py`. (The flag `settings.USER_INTERFACE_MODE` set to `"CMD"` can be used to skip the GUI entirely) 
 * The **Exit**-button terminates the simulator.
@@ -14,3 +16,8 @@
     * **Fosen & Haldorsen** is used for the given week number, entered in the field _Week no:_. For Oslo the week can be in the range 1..53. If the field is empty, 53 will be assumed.  For Utopia, week 48 is the only week number currently available. The button calls `get_initial_state` from `init_state.cityBike.parse.py` with hardwired default values for the last three parameters: `bike_class`("Bike"), `number_of_vans`(1), `random_seed`(1) 
     * For **Haflan, Haga & Spetalen** the _Week no_ field is not relevant. The button calls `get_initial_state` from `init_state.entur.scripts.py` with hardwired parameters with the same values as used in `main.py`.  
     * The **Test state** button is used for setting up small synthetic initial states. Currently ... **to be continued**
+
+
+## Limitations in current prototype
+
+* 
