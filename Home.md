@@ -63,7 +63,7 @@ The dashboard was developed as an aid for testing of various simulators and comp
 
 __IMAGE of GUI will appear here__
 
-**Details on GUI functionality and limitations**
+Details on GUI functionality and limitations
 
 
 
