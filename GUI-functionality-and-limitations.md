@@ -10,14 +10,18 @@
   * **Clear** clears those fields
   * **Download Oslo** starts the downloading. Progress is shown in terminal (console)
 * The **Select city section**
-  * **Find stations and distances** can be used after selecting a city, and it will produce three textfiles `stations.txt`,  `stationsAll.txt` and `Distances.txt` in the sub directory `init_state\cityBike\data\cityName`. Currently cityName can be "Oslo" or "Utopia". The task is performed by the function `calcDistances(cityName)` from `parse.py`. `stationsAll.txt` contains all stations found in the tripdata, but the list is "washed" by removing stations that were _not_ used at 26. April 2022. The remaining _active_ stations are reported on `stations.txt` and are used in the simulations. The city **Utopia** is artificial, and used to speed up testing by providing small real or synthetic tripdata files instead of the the full trip data sets from Oslo CityBike. **Bergen** is not yet implemented.
+  * **Find stations and distances** can be used after selecting a city, and it will produce three textfiles `stations.txt`,  `stationsAll.txt` and `Distances.txt` in the sub directory `init_state\cityBike\data\<cityName>`. Currently `<cityName>` can be "Oslo" or "Utopia". The task is performed by the function `calcDistances(<cityName>)` from `parse.py`. `stationsAll.txt` contains all stations found in the tripdata, but the list is "washed" by removing stations that were _not_ used at 26. April 2022. The remaining _active_ stations are reported on `stations.txt` and are used in the simulations. The city **Utopia** is artificial, and used to speed up testing by providing small real or synthetic tripdata files instead of the the full trip data sets from Oslo CityBike. **Bergen** is not yet implemented.
 * The **Set initial state section**
-  * The section offers three ways to set an initial state for the simulations. 
-    * **Fosen & Haldorsen** is used for the given week number, entered in the field _Week no:_. For Oslo the week can be in the range 1..53. If the field is empty, 53 will be assumed.  For Utopia, week 48 is the only week number currently available. The button calls `get_initial_state` from `init_state.cityBike.parse.py` with hardwired default values for the last three parameters: `bike_class`("Bike"), `number_of_vans`(1), `random_seed`(1) 
-    * For **Haflan, Haga & Spetalen** the _Week no_ field is not relevant. The button calls `get_initial_state` from `init_state.entur.scripts.py` with hardwired parameters with the same values as used in `main.py`.  
-    * The **Test state** button is used for setting up small synthetic initial states. Currently it implements an all-to-all topology with 4 stations, equal distances, speeds and probabilities. This and similar synthetic initial states can be useful for testing since their simplicity and regularity makes it easier to check if the traffic generated from simulation is correct. 
-* The **Calculate target state section**
-  * ... **to be continued**
+  * The section offers four ways to set an initial state for the simulations. 
+    * **CityBike** is used for the given week number, entered in the field _Week no:_. For Oslo the week can be in the range 1..53. If the field is empty, 53 will be assumed.  For Utopia, week 48 is the only week number currently available. The button calls `get_initial_state` from `init_state.cityBike.parse.py` with hardwired default values for the last three parameters: `bike_class`("Bike"), `number_of_vans`(3), `random_seed`(1) 
+    * Using **Entur** the _Week no_ field is not relevant. The button calls `get_initial_state` from `init_state.entur.scripts.py` with hardwired parameters with the same values as currently used in `main.py`.
+    * The **US-init** button calls `get_initial_state` from `init_state.fosen_haldorsen.preprocess.py` with hardwired parameters with the same values as currently used in `main.py`, except that `init_hour` is set to 7. 
+    * The **Test state** button is used for setting up small synthetic initial states. Currently it implements an all-to-all topology with 4 stations, equal travel times and scooter distribution. (See the code for further details). This and similar synthetic initial states can be useful during testing since their simplicity and regularity makes it easier to check if the traffic generated from simulation is correct. 
+* The **Calculate target state section** is used to set the target state that is a part of any initial state used in a simulation. There are three alternatives
+  * **Evenly** ...
+  * **Outflow** ...
+  * **US** ...
+* The **save and load state** section 
 
 
 ## Limitations in current prototype
