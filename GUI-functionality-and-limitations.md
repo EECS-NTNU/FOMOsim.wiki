@@ -33,9 +33,12 @@ starvation is the same as the probability for congestion.
 * **Simulation**
   * The four simulation parameters `Start-day`,  `Start-hour`,  `#days` and `#hours` have default values 1, 12, 0 and 2, but can all be changed by the user. Day 0 is Monday, start hour must be in the range 0..23
   * **Select policy:** is a menu where you must select one policy before simulation is allowed. The policies are:
-    * TBW
-    * TBW
-    * TBW
-    * TBW
-    * TBW
+    * _DoNothing_: No service vans
+    * _Random_: The service vans do random operations
+    * _FH greedy_: Greedy algorithm from Fosen and Haldorsen
+    * _HHS greedy_: Greedy algorithm from Haflan, Haga and Spetalen
+    * _FH_: Gurobi-based optimization algorithm from Fosen and Haldorsen
+    * _HHS_: Tensorflow-based optimization algorithm from Haflan, Haga, and Spetalen
+
+ 
 
