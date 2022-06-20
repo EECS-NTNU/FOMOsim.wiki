@@ -18,12 +18,24 @@
     * The **US-init** button calls `get_initial_state` from `init_state.fosen_haldorsen.preprocess.py` with hardwired parameters with the same values as currently used in `main.py`, except that `init_hour` is set to 7. 
     * The **Test state** button is used for setting up small synthetic initial states. Currently it implements an all-to-all topology with 4 stations, equal travel times and scooter distribution. (See the code for further details). This and similar synthetic initial states can be useful during testing since their simplicity and regularity makes it easier to check if the traffic generated from simulation is correct. 
 * The **Calculate target state section** is used to set the target state that is a part of any initial state used in a simulation. There are three alternatives
-  * **Evenly** ...
-  * **Outflow** ...
-  * **US** ...
-* The **save and load state** section 
+  * **Evenly** means that the target state is the same for all stations.
+  * **Outflow** uses two values for the target state; _big_ or _small_. _Big_ is used for those stations with more departures than arrivals, while _small_ is used for the other stations. 
+  * **US** ...**equal prob --- work in progress** ... ensures that the target state for a station is set such that the probability for
+starvation is the same as the probability for congestion.
+
+* The **save and load state** section
+  * **Save state** will save the current initial state in JSON-format at a file `<name>.json` in the current directory where `<name>`is the text-string given in the input field. If `<name>` is not given, the filename `SavedState.json` will be used.
+  * **Load state** will load the state saved at the filename given in the name field. If that file does not exist, you will get an `FileNotFoundError`.    
 
 
 ## Limitations in current prototype
 
-* 
+* **Simulation**
+  * The four simulation parameters `Start-day`,  `Start-hour`,  `#days` and `#hours` have default values 1, 12, 0 and 2, but can all be changed by the user. Day 0 is Monday, start hour must be in the range 0..23
+  * **Select policy:** is a menu where you must select one policy before simulation is allowed. The policies are:
+    * TBW
+    * TBW
+    * TBW
+    * TBW
+    * TBW
+
