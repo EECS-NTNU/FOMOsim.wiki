@@ -27,9 +27,6 @@ starvation is the same as the probability for congestion.
   * **Save state** will save the current initial state in JSON-format at a file `<name>.json` in the current directory where `<name>`is the text-string given in the input field. If `<name>` is not given, the filename `SavedState.json` will be used.
   * **Load state** will load the state saved at the filename given in the name field. If that file does not exist, you will get an `FileNotFoundError`.    
 
-
-## Limitations in current prototype
-
 * **Simulation**
   * The four simulation parameters `Start-day`,  `Start-hour`,  `#days` and `#hours` have default values 1, 12, 0 and 2, but can all be changed by the user. Day 0 is Monday, start hour must be in the range 0..23
   * **Select policy:** is a menu where you must select one policy before simulation is allowed. The policies are:
@@ -38,7 +35,16 @@ starvation is the same as the probability for congestion.
     * _FH greedy_: Greedy algorithm from Fosen and Haldorsen
     * _HHS greedy_: Greedy algorithm from Haflan, Haga and Spetalen
     * _FH_: Gurobi-based optimization algorithm from Fosen and Haldorsen
-    * _HHS_: Tensorflow-based optimization algorithm from Haflan, Haga, and Spetalen
+  * **Logg traffic** is a tick-box for selecting detailed logging of a simulation. The loggfile is a .txt file placed in folder `GUI/loggFiles` with a time stamp in the filename.
+
+* **Replay script section**
+  * While using the GUI the actions are logged to a scriptfile named `sessionLog.txt` in folder `GUI/loggFiles`. This file is in a format that allows replaying it using the **replay script** button. When pressed, a window pops up and you must press the **Load script names** button to see the available scripts from folder `GUI/scripts`. Pressing **confirm** starts the replay of the actions in the script.
+
+## Limitations in current prototype
+
+* yes, there are
+* more
+
 
  
 
