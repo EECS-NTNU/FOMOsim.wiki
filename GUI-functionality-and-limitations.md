@@ -38,7 +38,7 @@ starvation is the same as the probability for congestion.
   * **Logg traffic** is a tick-box for selecting detailed logging of a simulation. The loggfile is a .txt file placed in folder `GUI/loggFiles` with a time stamp in the filename.
 
 * **Replay script section**
-  * While using the GUI the actions are logged to a scriptfile named `sessionLog.txt` in folder `GUI/loggFiles`. This file is in a format that allows replaying it using the **replay script** button. When pressed, a window pops up and you must press the **Load script names** button to see the available scripts from folder `GUI/scripts`. Pressing **confirm** starts the replay of the actions in the script.
+  * While using the GUI the actions are logged to a scriptfile named `sessionScript.txt` in folder `GUI/scripts`. This file is in a format that allows replaying it using the **replay script** button. When pressed, a window pops up and you must press the **Load script names** button to see the available scripts from folder `GUI/scripts`. Pressing **confirm** starts the replay of the actions in the script.
 
 ## Limitations in current prototype
 
