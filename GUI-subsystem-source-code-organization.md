@@ -4,4 +4,4 @@ The GUI dashboard subsystem consists of the following main parts:
 * GUI command and script handler (file script.py)
 * GUI helper functions (file GUIhelpers.py)
 * script storage (subdirectory scripts)
-* logg-file storage (file loggFiles)
+* logg-file storage (subdirectory loggFiles)
