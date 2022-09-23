@@ -1,9 +1,7 @@
-[[Installation]]
-
-[[Example Simulation]]
-
-[[Developing]]
-
-[[GUI Dashboard]]
+* [[Installation]]
+* [[Example Simulation]]
+* [[Running on Solstorm (cluster)]]
+* [[Developing]]
+* [[GUI Dashboard]]
 
 
