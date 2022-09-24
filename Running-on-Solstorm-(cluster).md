@@ -11,8 +11,8 @@ You should use `solstorm.iot.ntnu.no` and not `solstorm-login.iot.ntnu.no`.
 The cluster support is built with four scripts:
 
 * `create_runs.py`: Creates the jobs to be distributed to the cluster.  Modify and run this script to generate the cluster jobs for your experiment. 
-* `run_all.sh`: Distributes all jobs created with `create_jobs.py` and runs them on the individual nodes
-* `run.py`: This script runs on all the individual compute nodes.  It is executed automatically by `run_all.sh` 
+* `run_all.sh`: Distributes all jobs created with `create_jobs.py` and runs them on the individual nodes.
+* `run.py`: This script runs on all the individual compute nodes.  It is executed automatically by `run_all.sh`.  Modify this to choose which data is stored in the output.csv file
 * `visualise_runs.py`: Example of how to visualize the results from the cluster run.
 
 # Usage
