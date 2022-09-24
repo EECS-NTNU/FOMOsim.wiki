@@ -1,10 +1,10 @@
 # Setup
 
-To use the cluster, you have to put the following in your `.bashrc`:
+To use the cluster, you have to put the following in your _.bashrc_:
 
 `module load Python/3.10.4-GCCcore-11.3.0` (or other python3 version)
 
-You should use `solstorm.iot.ntnu.no` and not `solstorm-login.iot.ntnu.no`. 
+You should use _solstorm.iot.ntnu.no_ and not _solstorm-login.iot.ntnu.no_. 
 
 # Scripts
 
