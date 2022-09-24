@@ -17,7 +17,7 @@ The cluster support is built with four scripts:
 
 # Usage
 
-1. First modify _create_runs.py_ with the requirements of your experiment
+1. Modify _create_runs.py_ with the requirements of your experiment
 2. On solstorm.iot.ntnu.no:
    1. Create the jobs like this:
       `$ python3 create_runs.py`
