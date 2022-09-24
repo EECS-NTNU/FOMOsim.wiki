@@ -18,10 +18,11 @@ The cluster support is built with four scripts:
 # Usage
 
 1. First modify _create_runs.py_ with the requirements of your experiment
-2. Create the jobs like this:
-   `$ python3 create_runs.py`
-3. Distribute and run all jobs like this:
-   `$ ./run_all.sh`
-4. The results are stored in _output.csv_
-5. Optionally visualize the results like this (on a computer with X11):
+2. On solstorm.iot.ntnu.no:
+   1. Create the jobs like this:
+      `$ python3 create_runs.py`
+   2. Distribute and run all jobs like this:
+      `$ ./run_all.sh`
+      The results are stored in _output.csv_
+3. Optionally visualize the results like this (on your PC):
    `$ python3 visualise_runs.py`
