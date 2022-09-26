@@ -2,13 +2,15 @@
 
 You should login to _solstorm.iot.ntnu.no_ and **not** _solstorm-login.iot.ntnu.no_. 
 
-To use the cluster, you have to put the following in your _.bashrc_:
+1. Put the following in your _.bashrc_ on solstorm:
 
 `module load Python/3.10.4-GCCcore-11.3.0` (or other python3 version)
 
-You also have to install the necessary python packages:
+2. Install the necessary python packages on solstorm:
 
 `pip3 install shapely numpy progress matplotlib tensorflow geopy pandas sklearn gurobipy jsonpickle bigquery`
+
+3. Clone the gitrepository on solstorm, and place the fomo-directory on /storage/users/$USER/
 
 # Scripts
 
