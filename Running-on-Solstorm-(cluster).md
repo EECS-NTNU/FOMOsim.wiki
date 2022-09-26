@@ -1,4 +1,5 @@
-<!-- https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax --!>
+<!-- https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax -->
+
 # Setup
 
 You should login to _solstorm.iot.ntnu.no_ and **not** _solstorm-login.iot.ntnu.no_. The following needs (in principal) only be executed once: 
