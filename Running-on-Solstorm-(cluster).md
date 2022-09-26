@@ -1,10 +1,14 @@
 # Setup
 
+You should login to _solstorm.iot.ntnu.no_ and **not** _solstorm-login.iot.ntnu.no_. 
+
 To use the cluster, you have to put the following in your _.bashrc_:
 
 `module load Python/3.10.4-GCCcore-11.3.0` (or other python3 version)
 
-You should use _solstorm.iot.ntnu.no_ and **not** _solstorm-login.iot.ntnu.no_. 
+You also have to install the necessary python packages:
+
+`pip3 install shapely numpy progress matplotlib tensorflow geopy pandas sklearn gurobipy jsonpickle bigquery`
 
 # Scripts
 
