@@ -25,14 +25,14 @@ The cluster support is built with four scripts:
 
 1. Modify _create_runs.py_ with the requirements of your experiment
 2. On solstorm.iot.ntnu.no:
-   0. Prework
+   1. Prework
       `$cd /storage/users/USER/fomo`
       Make sure you initialize git. E.g.: `$ git init` and `$ git pull`
       Potentially do a screen command:  `$ screen`
-   1. Create the jobs like this:
+   2. Create the jobs like this:
       `$ python3 create_runs.py`
-   2. Distribute and run all jobs like this:
+   3. Distribute and run all jobs like this:
       `$ ./run_all.sh`
-   3. The results are stored in _output.csv_
+   4. The results are stored in _output.csv_
 3. Optionally visualize the results like this (on your PC):
    `$ python3 visualise_runs.py`
