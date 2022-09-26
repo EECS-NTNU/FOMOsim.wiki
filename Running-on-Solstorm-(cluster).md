@@ -1,6 +1,6 @@
 # Setup
 
-You should login to _solstorm.iot.ntnu.no_ and **not** _solstorm-login.iot.ntnu.no_. 
+You should login to _solstorm.iot.ntnu.no_ and **not** _solstorm-login.iot.ntnu.no_. The following needs (in principal) only be executed once: 
 
 1. Put the following in your _.bashrc_ on solstorm:
 
@@ -25,6 +25,10 @@ The cluster support is built with four scripts:
 
 1. Modify _create_runs.py_ with the requirements of your experiment
 2. On solstorm.iot.ntnu.no:
+   0. Prework
+      `$cd /storage/users/USER/fomo`
+      Make sure you initialize git. E.g.: `$ git init` and `$ git pull`
+      Potentially do a screen command:  `$ screen`
    1. Create the jobs like this:
       `$ python3 create_runs.py`
    2. Distribute and run all jobs like this:
