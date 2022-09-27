@@ -2,7 +2,7 @@
 
 # Setup
 
-You should login to _solstorm.iot.ntnu.no_ and **not** _solstorm-login.iot.ntnu.no_. The following needs (in principal) only be executed once: 
+You should login to _solstorm-login.iot.ntnu.no_. The following needs (in principal) only be executed once: 
 
 1. Put the following in your _.bashrc_ on solstorm:
 
