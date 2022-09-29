@@ -34,7 +34,7 @@ The cluster support is built with four scripts:
    2. Create the jobs like this:
       `$ python3 create_runs.py`
    3. Distribute and run all jobs like this:
-      `$ ./run_all.sh`
+      `$ ./run_all.sh <node0> [node1] [node2] ... [nodeN]`
    4. The results are stored in _output.csv_
 3. Optionally visualize the results like this (on your PC):
    `$ python3 visualise_runs.py`
