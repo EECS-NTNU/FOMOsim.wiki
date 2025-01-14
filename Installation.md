@@ -12,6 +12,8 @@ On Linux, run the following commands to install python dependencies:
 
 `$ sudo apt install python3-tk libasound2-dev python3-pil.imagetk`
 
+You should probable create (and activate) a python venv, and then install the following packages:
+
 `$ pip3 install shapely numpy progress matplotlib tensorflow geopy pandas gurobipy PySimpleGUI beepy jsonpickle bigquery attr contextily geopandas`
 
 On Windows (Win 10, or Win 11), the code is running with the following setup:
