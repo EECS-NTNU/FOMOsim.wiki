@@ -1,4 +1,3 @@
-# FOMOsim Refactor Notes (Oct. 2025)
 Recently, FOMOSim has gone through a major refactoring process involving the merging of the "prep_testing" branch into "main", better data handling between the simulator and policies, and various runtime performance enhancements.
 
 As a result, policies written for FOMOSim before this process will likely be broken, as they no longer implement the correct data-handling techniques. Additionally, there may be some new bugs or quirks that haven't yet been discovered.
