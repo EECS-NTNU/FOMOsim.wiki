@@ -1,4 +1,6 @@
-Recently, FOMOSim has gone through a major refactoring process involving the merging of the "prep_testing" branch into "main", better data-handling between the simulator and policies, and various runtime performance enhancements.
+FOMOSim now supports both station-based bike sharing and free-floating e-scooter sharing systems, enabling the simulation and evaluation of hybrid micromobility environments and operational collaboration between different system types. This update greatly extends the simulator’s flexibility and realism, providing a foundation for testing advanced policies such as dynamic rebalancing, battery management, and cross-system cooperation.
+
+To enable these new capabilities, FOMOSim has gone through a major refactoring process involving the merging of the "prep_testing" branch into "main", better data-handling between the simulator and policies, and various runtime performance enhancements.
 
 As a result, policies written for FOMOSim before this process will likely be broken, as they no longer implement the correct data-handling techniques. Additionally, there may be some new bugs or quirks that haven't yet been discovered.
 
